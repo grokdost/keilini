@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://keilini.vercel.app/sitemap.xml
